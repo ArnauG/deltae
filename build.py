@@ -96,7 +96,7 @@ def json_ld(lang, t):
                 },
                 "areaServed": {"@type": "AdministrativeArea", "name": "Catalunya"},
                 "knowsLanguage": LANGS,
-                "sameAs": ["https://portantveus.cat", "https://activapp.cat", "https://passagetothestand.com"],
+                "sameAs": ["https://portantveus.cat", "https://activapp.cat", "https://passagetothestand.com", "https://aranos.cat"],
             },
             {
                 "@type": "WebSite",
